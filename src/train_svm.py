@@ -1,7 +1,7 @@
 # Part 1 — Imports
 
 import numpy as np
-import joblib
+import joblib  # saves the trained model
 
 from sklearn.svm import SVC
 from sklearn.metrics import accuracy_score, classification_report
@@ -24,7 +24,7 @@ print("Validation labels:", y_val.shape)
 # Part 3 — Create and train our SVM
 
 model = SVC(
-    kernel="rbf",
+    kernel="rbf", # separate classes using nonlinear boundaries.
     C=10,
     gamma="scale",
     decision_function_shape="ovo"
