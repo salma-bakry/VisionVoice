@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# VisionVoice project files
+dataset/
+*.pkl
+
+# Ignore generated test images
+test_images/*
+
+# Keep original test inputs
+!test_images/test_hello_world.png
+!test_images/test_ij.png
