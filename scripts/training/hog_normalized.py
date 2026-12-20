@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 
 from skimage.feature import hog
-from normalize import normalize_char
+from src.normalize import normalize_char
 
 PATH = "dataset/processed"
 
