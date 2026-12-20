@@ -13,12 +13,12 @@ y_val = np.load("dataset/processed/y_val.npy")
 # Change only C
 model = SVC(
     kernel="rbf",
-    C=100,
+    C=1,
     gamma="scale",
     decision_function_shape="ovo"
 )
 
-print("Training with C=100...")
+print("Training with C=1...")
 model.fit(X_train, y_train)
 
 print("Evaluating...")
